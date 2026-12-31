@@ -1,5 +1,6 @@
 <!-- 1. BADGES E HEADER VISUAL -->
-# 💈 Barbearia Juvino
+
+# 💈 Barbearia Premium
 
 > Site institucional para barbearias, com foco em conversão, acessibilidade e experiência do usuário — desenvolvido em HTML5, CSS3 e JavaScript puro.
 
@@ -13,11 +14,13 @@
 </div>
 
 <!-- 2. DESCRIÇÃO DO PROJETO -->
+
 ## 📋 Sobre o Projeto
 
 O projeto é um site institucional criado para barbearias que desejam se destacar das demais tendo mais conversões de clientes, sendo mais profissionais e tendo uma vitrine apresentando seu negócio.
 
 <!-- 3. PROBLEMA QUE O SITE RESOLVE -->
+
 ## 🔧 Problema que o Site Resolve
 
 O barbeiro que trabalha solo enfrenta um desafio diário: interromper atendimentos para responder mensagens no WhatsApp, confirmar horários e agendar clientes.
@@ -25,6 +28,7 @@ O barbeiro que trabalha solo enfrenta um desafio diário: interromper atendiment
 O site centraliza essas informações publicamente — horários de funcionamento, serviços e canal de contato direto — reduzindo interrupções durante o trabalho e mensagens fora do horário.
 
 <!-- 4. DEMONSTRAÇÃO — link ao vivo + screenshot + GIF -->
+
 ## 🚀 Demonstração
 
 [🔗 Acesse o projeto ao vivo](https://josegabrieldev.github.io/barbearia/)
